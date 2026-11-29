@@ -1,0 +1,148 @@
+{
+  "date": "2026-11-29",
+  "coverage": "2026-11-28 to 2026-11-29 (Asia/Bangkok, UTC+7)",
+  "keywords": [
+    "LINE OA healthcare",
+    "Biz-Solutions Awards",
+    "Google Apps Script",
+    "No SDK releases"
+  ],
+  "summary": "A quiet weekend. A randomized trial in BMC Public Health finds a LINE OA program with village health volunteers raised health literacy in rural Thailand, and more Taiwan award winners show Edge AI health checks and LINE Touch inside OAs. No SDK or LINE Developers changes; the API Playground shutdown takes effect Nov 30.",
+  "image": {
+    "local_path": "assets/2026-11-29.jpg",
+    "source_url": "https://www.cdns.com.tw/articles/1497293",
+    "credit": "中華日報 (cdns.com.tw)"
+  },
+  "items": [
+    {
+      "topic": "Healthcare case study (Thailand)",
+      "title": "BMC Public Health trial: a LINE OA health literacy program with village volunteers beat routine care in rural Thailand",
+      "summary": "A randomized controlled trial of 62 hazardous drinkers in rural Thailand compared a 12-month program delivered through a LINE Official Account, backed by Village Health Volunteers, with routine primary care. The LINE OA group had significantly larger health literacy gains at 6 and 12 months and a greater relative drop in serum ALT, but AUDIT drinking scores fell in both groups with no significant difference; the authors call the ALT result hypothesis-generating. Funded by ThaiHealth via Thaksin University.",
+      "url": "https://bmcpublichealth.biomedcentral.com/articles/10.1186/s12889-026-30553-z",
+      "date": "2026-11-28",
+      "keywords": [
+        "LINE OA",
+        "Healthcare",
+        "Thailand",
+        "RCT",
+        "Village Health Volunteers"
+      ],
+      "links": [
+        {
+          "label": "Bioengineer.org write-up of the trial",
+          "url": "https://bioengineer.org/digital-health-literacy-program-improves-liver-enzyme-levels-in-rural-thailand/",
+          "date": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "topic": "Case studies (Taiwan)",
+      "title": "More LINE Biz-Solutions Awards 2026 winners: Edge AI health check in an OA, FamilyMart MINI App with LINE Touch, Decathlon NFC sign-up",
+      "summary": "Follow-up to the GLike item in the last issue. The fourth LINE Biz-Solutions Awards in Taiwan drew 133 entries and gave 9 gold and 6 silver awards. H2U's 'Health Snap' runs Edge AI and rPPG inside a LINE Official Account so users measure cardiovascular and stress data with a 40 second phone camera scan, no app or wearable. FamilyMart ties its OA, LINE MINI App, LINE Touch and CRM together so a tap in store links membership; Decathlon used LINE Touch NFC for marathon runner sign-up and reports over 58,000 new OA friends and 81% first purchase rate. McDonald's used LIFF with LINE Beacon, and Taiwan Cement Energy Storage runs charging station booking and payment through its OA.",
+      "url": "https://www.cdns.com.tw/articles/1497293",
+      "date": "2026-11-27",
+      "keywords": [
+        "LINE Biz-Solutions Awards",
+        "Edge AI",
+        "LINE MINI App",
+        "LINE Touch",
+        "Taiwan"
+      ],
+      "links": [
+        {
+          "label": "OneGeek1979 summary of the AI and MINI App winners",
+          "url": "https://onegeek1979.com/news/100433",
+          "date": "2026-11-28"
+        },
+        {
+          "label": "yam news: awards announced, FamilyMart and Decathlon",
+          "url": "https://n.yam.com/Article/20261127742083",
+          "date": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "topic": "Tutorial (Japan)",
+      "title": "Free Zenn book: build a location-based survey LINE bot with a Google Apps Script template",
+      "summary": "A beginner 'light' handbook for a Sasebo community data workshop. You copy a Google Sheets GAS template to get a LINE bot that receives a location picked on a map, asks questions defined in the sheet, and collects answers into one 'submission' table you can export as CSV. Chapters also cover extending with LINE features, combining with open data, and troubleshooting. Free, about 63,000 characters.",
+      "url": "https://zenn.dev/4geru/books/sasebo-wellbeing-line-bot-handson",
+      "date": "2026-11-28",
+      "keywords": [
+        "Google Apps Script",
+        "Location message",
+        "Survey bot",
+        "Beginner"
+      ],
+      "links": []
+    },
+    {
+      "topic": "Developer write-up (Japan)",
+      "title": "Qiita: rebuilding a nightly 'last train' LINE alert with MacroDroid, GAS and the Messaging API using Claude Code",
+      "summary": "At 23:00 an Android MacroDroid macro checks location and, if the user is away from home, Google Apps Script sends a last-train search link to LINE through the Messaging API. The author found the version designed six months earlier never worked, had Claude Code investigate and reimplement it, and documents the GAS skeleton, clasp deploys from local, four pitfalls and a debugging checklist.",
+      "url": "https://qiita.com/ferdinand5819/items/932ca7b7995a2f2c39c1",
+      "date": "2026-11-28",
+      "keywords": [
+        "Messaging API",
+        "Google Apps Script",
+        "clasp",
+        "Claude Code"
+      ],
+      "links": []
+    },
+    {
+      "topic": "Bot product (Japan)",
+      "title": "Free QR code LINE bot: send text to get a QR image, send a photo of a QR code to get its contents",
+      "summary": "A small free bot posted on Qiita that generates a QR code image from any text or URL and decodes QR codes from photos or screenshots, with the same bot also offered on Telegram. A simple example of an image-in, image-out utility bot.",
+      "url": "https://qiita.com/projectkanibot/items/6a22e5c5664647eea025",
+      "date": "2026-11-28",
+      "keywords": [
+        "Utility bot",
+        "Image messages",
+        "QR code"
+      ],
+      "links": []
+    },
+    {
+      "topic": "LINE app (catch-up)",
+      "title": "Catch-up: the LINE Chrome and Whale browser extensions end on Jan 26, 2027",
+      "summary": "Missed in earlier issues. LY Corporation updated a notice on Nov 24 saying the LINE extension for Chrome and Whale will stop on January 26, 2027, and points PC users to the Windows and Mac apps. It warns it will not ask users for personal or login details because of the shutdown.",
+      "url": "https://japan.cnet.com/article/35255377/",
+      "date": "2026-11-25",
+      "keywords": [
+        "LINE for Chrome",
+        "End of service",
+        "LY Corporation"
+      ],
+      "links": []
+    },
+    {
+      "topic": "Platform status",
+      "title": "No new SDK, LIFF, Dify or n8n releases since the last issue; two Nov 30 changes take effect tomorrow",
+      "summary": "No releases since Nov 28: line-bot-sdk Python v3.27.0, Node.js v11.4.0 and PHP v12.9.0 (Oct 27); Java v10.2.0, Go v8.23.0 and Ruby v2.11.0 (Sep 29); line-bot-mcp-server v0.5.0; liff-cli v0.5.0; @line/liff 2.32.0 (Nov 9); Dify 1.20.0 (Nov 18); n8n latest is still 2.50.3 (Nov 27). No new LINE Developers notices after the Nov 27 LIFF and LINE Login outage note. Reminders: the API Playground in the Messaging API reference shuts down on Nov 30, and in Taiwan blocking an OA disables the free stickers and emoji it gave out from Nov 30.",
+      "url": "https://developers.line.biz/en/news/2026/11/13/api-playground-discontinuation/",
+      "date": "2026-11-13",
+      "keywords": [
+        "No SDK releases",
+        "API Playground",
+        "Nov 30"
+      ],
+      "links": [
+        {
+          "label": "line-bot-sdk-nodejs releases",
+          "url": "https://github.com/line/line-bot-sdk-nodejs/releases",
+          "date": "2026-10-27"
+        },
+        {
+          "label": "n8n 2.50.3 release",
+          "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.3",
+          "date": "2026-11-27"
+        },
+        {
+          "label": "Taiwan blocked OA sticker rule (Newtalk)",
+          "url": "https://newtalk.tw/news/view/2026-11-27/1074002",
+          "date": "2026-11-27"
+        }
+      ]
+    }
+  ]
+}
