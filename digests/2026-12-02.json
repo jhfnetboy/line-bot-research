@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-02",
+  "coverage": "2026-11-30 to 2026-12-02 (Asia/Bangkok, UTC+7)",
+  "keywords": [
+    "Premium ID price",
+    "Agentic recommendations",
+    "Premium Block",
+    "CRM option",
+    "LINE MINI App",
+    "No SDK releases"
+  ],
+  "summary": "LINE OA Thailand will double the Premium ID fee from Feb 1, 2027 (444 to 888 baht a year on web). In Japan, Criteo and Mico put an intent-asking recommendation agent into LINE OA chats, LINE Labs tests Premium Block, and municipalities, ferries and retailers keep moving services into OAs and MINI Apps. No SDK, LIFF or Dify releases.",
+  "image": {
+    "local_path": "assets/2026-12-02.jpg",
+    "source_url": "https://netshop.impress.co.jp/n/2026/12/02/17125",
+    "credit": "Netshop Forum (Impress)"
+  },
+  "items": [
+    {
+      "topic": "OA pricing (Thailand)",
+      "title": "LINE OA Thailand doubles the Premium ID fee from Feb 1, 2027: 444 to 888 baht a year on web and Android",
+      "summary": "LINE for Business Thailand announced on Dec 1 that Premium ID (the custom @ID for an Official Account) goes from 444 to 888 baht per year via the OA Web Store and Android, and from 459 to 899 baht via the iOS App Store, for new sign-ups and renewals billed from Feb 1, 2027. Renewals billed in January 2027 keep the old price; iOS users can buy through the Web Store at 888 baht instead. Basic (random) IDs stay free, and LINE says new Premium ID perks will be announced later.",
+      "url": "https://lineforbusiness.com/th/news/20261201",
+      "date": "2026-12-01",
+      "keywords": [
+        "Premium ID",
+        "LINE OA Thailand",
+        "Pricing"
+      ],
+      "links": [
+        {
+          "label": "LINE OA Web Store",
+          "url": "https://manager.line.biz/webstore",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "topic": "AI agents on LINE OA (Japan)",
+      "title": "Criteo and Mico launch an 'Agentic Recommendation Service for LINE Official Account'; Wacoal PoC saw 14% higher CTR",
+      "summary": "The service triggers on cart adds or product views, asks the user in the LINE chat what they want (for example a lower budget or another color) through choices or free text, then sends that intent to Criteo's recommendation engine and returns matching products in LINE. In a PoC at Wacoal, users who started the agent had a 14% higher CTR than before. Criteo says it is its first service of this kind in APAC.",
+      "url": "https://prtimes.jp/main/html/rd/p/000000042.000005449.html",
+      "date": "2026-12-01",
+      "keywords": [
+        "Agentic commerce",
+        "Criteo",
+        "Mico",
+        "LINE OA"
+      ],
+      "links": [
+        {
+          "label": "Mico announcement",
+          "url": "https://mico-inc.com/news/1859/",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "topic": "LINE app change (Japan)",
+      "title": "LINE Labs adds 'Premium Block' from Dec 2: hide yourself from the other person's friend list, plus a 'Users who added you' view",
+      "summary": "LY Corporation is testing Premium Block free for all users in LINE Labs (LINE 26.18.0, rolling out to everyone by around Dec 14) before making it an LYP Premium perk this winter. On top of a normal block, your profile disappears from the blocked person's friend list; existing chats, shared groups and history are not removed from their side. A companion view lists people who added you but you have not added, with the route they used (phone number, LINE ID, QR code). This is for personal accounts, not Official Accounts.",
+      "url": "https://prtimes.jp/main/html/rd/p/000001844.000129774.html",
+      "date": "2026-12-01",
+      "keywords": [
+        "LINE Labs",
+        "Privacy",
+        "LYP Premium"
+      ],
+      "links": []
+    },
+    {
+      "topic": "OA features (Japan)",
+      "title": "LY Corporation and Clubnets webinar on Dec 9 about the OA 'CRM option', including a preview of upcoming features",
+      "summary": "A free online session (Dec 9, 14:00 to 15:00 JST) for store operators covers the CRM option's user list, forms with auto-tagging, list-based segment delivery, automation triggered by birthdays, tags or form answers, and Chat Pro, plus a Grand Bowl case study and a slot on new features scheduled for release. LY's own page lists the CRM option at 5,000 yen a month (tax excluded), including Chat Pro, which adds an AI chatbot (beta); it is only open to accounts with fewer than 100,000 friends and a verified Business Manager connection.",
+      "url": "https://www.clubnets.jp/infos/id/229",
+      "date": "2026-12-01",
+      "keywords": [
+        "CRM option",
+        "Segment delivery",
+        "Webinar"
+      ],
+      "links": [
+        {
+          "label": "Webinar page",
+          "url": "https://www.clubnets.jp/event/webinar/20261209",
+          "date": "2026-12-01"
+        },
+        {
+          "label": "LY: CRM option overview (updated Nov 25)",
+          "url": "https://www.lycbiz.com/jp/column/line-official-account/service-information/crm/",
+          "date": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "topic": "Government OA (Japan)",
+      "title": "Samani town in Hokkaido renews its LINE OA with chatbot menus, segment delivery and in-LINE e-applications with My Number card ID checks",
+      "summary": "PlayNext Lab rebuilt the town's account on its Smart Public Lab for GovTech program, live from Dec 1. Three rich menus launch chatbots, residents pick delivery categories and their garbage collection district, and certificates such as resident records, family registers and tax certificates can be requested and paid for inside LINE. Identity checks and e-signatures use the LINE Pay public personal authentication service by reading the My Number card.",
+      "url": "https://prtimes.jp/main/html/rd/p/000000266.000028653.html",
+      "date": "2026-12-01",
+      "keywords": [
+        "GovTech",
+        "Municipal LINE OA",
+        "e-application"
+      ],
+      "links": [
+        {
+          "label": "Samani town notice",
+          "url": "http://www.samani.jp/news/index.html",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "topic": "Transport OA (Japan)",
+      "title": "Kyushu Shosen ferries open a menu-only LINE OA for service status, booking, timetables and fares",
+      "summary": "The Nagasaki and Sasebo to Goto Islands operator opened @kyushushosen on Dec 1. The rich menu links to service status and cancellations, booking, timetables and fares, port guides, news and FAQ. The company states the account does not reply to individual questions and does not push service status messages; users must open the website from the menu. A simple pattern for operators who want a LINE entry point without chat staffing or message costs.",
+      "url": "https://kyusho.co.jp/posts/9827",
+      "date": "2026-12-01",
+      "keywords": [
+        "Rich menu",
+        "Transport",
+        "LINE OA"
+      ],
+      "links": []
+    },
+    {
+      "topic": "LINE MINI App (retail, Japan)",
+      "title": "Hibiya-Kadan merges store, EC and subscription memberships into 'Bloom Members' built as a LINE MINI App",
+      "summary": "The florist launched Bloom Members on Dec 1 as a LINE MINI App, so there is no separate app download or new ID and password; users sign up from the LINE OA or an in-store QR code. It shows a barcode member card, shared points across stores and hibiyakadan.com (after a one-time account link), purchase history and five member ranks, plus daily-use content such as flower fortune telling that also earns points. Mobile order and the Hananohi subscription join in stages after Dec 1.",
+      "url": "https://hibiya.co.jp/news/post20261201/",
+      "date": "2026-12-01",
+      "keywords": [
+        "LINE MINI App",
+        "Membership",
+        "Retail"
+      ],
+      "links": [
+        {
+          "label": "Netshop Forum analysis",
+          "url": "https://netshop.impress.co.jp/n/2026/12/02/17125",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "topic": "LINE MINI App (games and kids, Japan)",
+      "title": "More no-install content on LINE MINI App: Gokko Land kids' job-play app and three SAT-BOX 'Tsukue de' games",
+      "summary": "KidsStar made Gokko Land, its children's social experience app with 9 million cumulative downloads, available as a LINE MINI App on Dec 1, with no download, sign-up or login. SAT-BOX added table tennis, bowling and shogi games to LINE MINI App the same day, bringing its MINI App games to seven, and promotes them through its own LINE OA.",
+      "url": "https://www.kidsstar.co.jp/topics",
+      "date": "2026-12-01",
+      "keywords": [
+        "LINE MINI App",
+        "Games",
+        "Kids"
+      ],
+      "links": [
+        {
+          "label": "SAT-BOX press release",
+          "url": "https://prtimes.jp/main/html/rd/p/000000165.000009163.html",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "topic": "LY Tech Blog",
+      "title": "LY Tech Blog: Go support team report from Go Conference 2026 (uuid in the Go 1.27 standard library, synctest and httptest)",
+      "summary": "LY Corporation's internal Go support team, which provides tools and libraries for Go developers across the company, sponsored Go Conference 2026 (Sep 11) and summarizes the sessions it found most useful: why a small uuid package (v4 and v7 only) entered the standard library in Go 1.27, and how testing/synctest changes HTTP server tests. Background reading for teams running Go services, including bots built on line-bot-sdk-go.",
+      "url": "https://techblog.lycorp.co.jp/ja/20261201b",
+      "date": "2026-12-01",
+      "keywords": [
+        "Go",
+        "LY Tech Blog"
+      ],
+      "links": []
+    },
+    {
+      "topic": "Platform status",
+      "title": "No new SDK, LIFF, Dify or LINE Developers updates; n8n moves its stable tag and ships 3.5.0 beta",
+      "summary": "No line-bot-sdk releases since Oct 27 (Python v3.27.0, Node.js v11.4.0, PHP v12.9.0) and Sep 29 (Java v10.2.0, Go v8.23.0, Ruby v2.11.0); line-bot-mcp-server v0.5.0 and liff-cli v0.5.0 unchanged; @line/liff still 2.32.0 (Nov 9); Dify still 1.20.0 (Nov 18). The newest LINE Developers notice is still the Nov 30 API Playground discontinuation. n8n published 3.5.0 as a prerelease on Dec 1 with no detailed notes, and updated its stable tag the same day.",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.0",
+      "date": "2026-12-01",
+      "keywords": [
+        "No SDK releases",
+        "n8n"
+      ],
+      "links": [
+        {
+          "label": "line-bot-sdk-python releases",
+          "url": "https://github.com/line/line-bot-sdk-python/releases",
+          "date": "2026-10-27"
+        },
+        {
+          "label": "LINE Developers news",
+          "url": "https://developers.line.biz/en/news/",
+          "date": "2026-11-30"
+        }
+      ]
+    }
+  ]
+}
