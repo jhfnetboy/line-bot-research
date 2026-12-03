@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-03",
+  "coverage": "2026-12-01 to 2026-12-03 (Asia/Bangkok, UTC+7)",
+  "keywords": [
+    "LINE Agency Day",
+    "Messaging API growth",
+    "Sponsored Stickers",
+    "Research feature ended",
+    "GenAI chatbot",
+    "Rich menu",
+    "No SDK releases"
+  ],
+  "summary": "LINE Thailand's Agency Day put numbers on the OA developer market: Messaging API connections up nearly 5x year on year, and Sponsored Stickers now stop working if the user blocks the brand's OA. In Japan, the OA Research survey feature is gone as of Dec 2. Thailand's deposit agency adds a GenAI chatbot to its OA, and Cecile ships a tabbed rich menu. No SDK, LIFF or Dify releases.",
+  "image": {
+    "local_path": "assets/2026-12-03.jpg",
+    "source_url": "https://homeday.co.th/articles/news/dpa-20261202",
+    "credit": "HomeDay"
+  },
+  "items": [
+    {
+      "topic": "LINE Ads and OA (Thailand)",
+      "title": "LINE Agency Day 2026 in Thailand: Messaging API connections up nearly 5x, and Sponsored Stickers now lock when a user blocks the brand's OA",
+      "summary": "At LINE Agency Day 2026, LINE Thailand said targeted LINE OA messaging grew 17% in 2026 and Messaging API connections grew nearly 5 times year on year, led by health and beauty businesses. From December 2026, a user who downloads a brand's Sponsored Stickers and then blocks that brand's OA cannot use the stickers until they unblock it. LINE also said Chat Ads (ad click opens the OA chat without adding a friend, with welcome messages and auto Q&A before handoff to an admin) shows 60% higher CTR than other LINE Ads objectives, and advertisers who keep using the Report Agent in LINE Ads AI Agent see 1.4x average CTR; agencies with their own AI tools can connect through the LINE Ads API.",
+      "url": "https://www.ryt9.com/s/prg/12861112",
+      "date": "2026-12-03",
+      "keywords": [
+        "LINE Agency Day",
+        "Messaging API growth",
+        "Sponsored Stickers",
+        "Chat Ads",
+        "LINE Ads AI Agent"
+      ],
+      "links": [
+        {
+          "label": "Same release on Newswit",
+          "url": "https://www.newswit.com/th/iegv19vdn1pp90cs8rs39oeio8t3hdet",
+          "date": "2026-12-03"
+        },
+        {
+          "label": "Our Nov 28 item on Chat Ad and LINE Ads AI Agent (AdSight Talk)",
+          "url": "https://line-bot-research.pages.dev/days/2026-11-28/",
+          "date": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "topic": "OA features (Japan)",
+      "title": "LINE OA 'Research' surveys are gone as of Dec 2, including past results; Flex nesting limit and MINI App search changes recapped",
+      "summary": "Social PLUS's November roundup confirms the LINE OA Research (survey) feature and the account satisfaction survey ended on Dec 2, 2026: creation and answers stopped on Nov 18, and past results can no longer be viewed or downloaded. Operators should remove dead survey links from greeting messages, rich menus and step deliveries. The same roundup recaps the 20-level limit on Flex Message box nesting (deeper messages return 400 Bad Request since Nov 19) and notes that LY Ads dynamic display ads can use the Business Manager product catalog from Dec 10 (under 300,000 products, verified and connected Business Manager).",
+      "url": "https://blog.socialplus.jp/knowledge/summary-202611/",
+      "date": "2026-12-02",
+      "keywords": [
+        "Research feature ended",
+        "Flex Message nesting",
+        "Dynamic display ads",
+        "Business Manager catalog"
+      ],
+      "links": [
+        {
+          "label": "Kuzen guide: Research shutdown schedule and alternatives (updated)",
+          "url": "https://kuzen.io/blogs/line-official-research-end",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "topic": "AI chatbots on LINE OA (Thailand)",
+      "title": "Thailand's Deposit Protection Agency launches a Generative AI chatbot on its LINE OA (@dpathailand) with a free mascot sticker",
+      "summary": "The Deposit Protection Agency (DPA) relaunched its mascot 'Nong Pokpong' together with a Generative AI chatbot that answers deposit protection questions 24 hours a day on its LINE Official Account and Facebook Messenger. Users who add @dpathailand as a friend get a free LINE sticker set, a common Thai public-sector pattern for growing an OA's friend base before using it as a service channel.",
+      "url": "https://homeday.co.th/articles/news/dpa-20261202",
+      "date": "2026-12-02",
+      "keywords": [
+        "Generative AI chatbot",
+        "Public sector",
+        "Thailand",
+        "LINE sticker"
+      ],
+      "links": []
+    },
+    {
+      "topic": "Rich menu design (Japan)",
+      "title": "Cecile rebuilds its LINE OA rich menu as three tabs: deals, phone ordering and catalog ordering",
+      "summary": "Mail-order retailer Cecile switched its OA rich menu to a tab layout with 'Deals', 'Phone order' (a direct entry to the order-only dial) and 'Catalog order' (straight to the online order sheet where users type catalog numbers and sizes). It is a practical example of a tabbed rich menu routing users to each ordering channel, including offline ones, for an older catalog customer base.",
+      "url": "https://prtimes.jp/main/html/rd/p/000000405.000078521.html",
+      "date": "2026-12-02",
+      "keywords": [
+        "Rich menu",
+        "Tabs",
+        "Retail",
+        "Japan"
+      ],
+      "links": [
+        {
+          "label": "Cecile corporate news",
+          "url": "https://corp.cecile.co.jp/news/xk9cdi86zi/",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "topic": "Platform status",
+      "title": "No new SDK, LIFF, Dify or LINE Developers updates; n8n ships 3.4.2, 2.50.6 and 1.123.103 patches plus 3.5.1 beta",
+      "summary": "No line-bot-sdk releases since Oct 27 (Python v3.27.0, Node.js v11.4.0, PHP v12.9.0) and Sep 29 (Java v10.2.0, Go v8.23.0, Ruby v2.11.0); line-bot-mcp-server still v0.5.0; @line/liff still 2.32.0 (Nov 9); Dify still 1.20.0 (Nov 18). No new LINE Developers notice appeared in the last 48 hours. n8n published patch releases 3.4.2, 2.50.6 and 1.123.103 and the 3.5.1 prerelease on Dec 2 (UTC), and moved its stable and beta tags.",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.4.2",
+      "date": "2026-12-02",
+      "keywords": [
+        "No SDK releases",
+        "n8n"
+      ],
+      "links": [
+        {
+          "label": "n8n 3.5.1 (beta)",
+          "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.1",
+          "date": "2026-12-02"
+        },
+        {
+          "label": "line-bot-sdk-python releases",
+          "url": "https://github.com/line/line-bot-sdk-python/releases",
+          "date": "2026-10-27"
+        },
+        {
+          "label": "LINE Developers news",
+          "url": "https://developers.line.biz/en/news/",
+          "date": "2026-11-30"
+        }
+      ]
+    }
+  ]
+}
