@@ -5,6 +5,7 @@ Daily research digest on LINE bot development and the LINE platform, published a
 - Live site: https://line-bot-research.pages.dev/
 - Repo: https://github.com/jhfnetboy/line-bot-research
 - Time zone: Asia/Bangkok (UTC+7); updated each morning
+- New bot handoff (Chinese): [handoff/HANDOFF.md](handoff/HANDOFF.md)
 
 ## Layout
 
